@@ -1,0 +1,12 @@
+[
+  {
+    "file": "2762 (текст).docx",
+    "status": "error",
+    "error": "OpenAI API error: Object of type bytes is not JSON serializable"
+  },
+  {
+    "file": "2762 (презентация).pptx",
+    "status": "error",
+    "error": "OpenAI API error: Object of type bytes is not JSON serializable"
+  }
+]
